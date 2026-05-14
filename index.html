@@ -1,128 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <title>VSCDS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body style="background-color: black; color: white;">
-  
-  <div class="titulos" style="text-align: center;">
-    <h1>Victor Soares Couto da Silva</h1>
-  </div>
-  <hr>
-  
-  <div class="imagens" style="text-align: center;">
-    <img src="perfil.jpeg" alt="Foto de Perfil" width="250" height="300">
-  </div>
-  
-  <div class="textos" style="text-align: center;">
-    <p>Sempre gostei de resolver problemas matemáticos, isso, junto à minha curiosidade pela tecnologia, desde pequeno,  acabou me levando à programação. Atualmente, faço um curso de graduação tecnólogo, ADS (Análise e Desenvolvimento de Sistemas) no Instituto Federal de Pernambuco. Busco sempre me aprimorar, seja aprendendo novas linguagens de programação ou tecnologias, sempre pondo em prática em projetos.</p>
-    <p><mark>Disciplinas Cursadas</mark></p>
-  </div>
-  
-  <div class="listas">
-    <ul type="square">
-      <li>Empreendedorismo em Négocios de Tic</li>
-      <li>Ética e Responsabilidade Socioambiental</li>
-      <li>Iniciação à Informática</li>
-      <li>Introdução à Programação
-        <ul>
-          <li>Python</li>
-        </ul>
-      </li>
-      <li>Lingua Inglesa Aplicada</li>
-      <li>Matemática Aplicada</li>
-      <li>Arquitetura de Computadores</li>
-      <li>Banco de Dados I</li>
-      <li>Engenharia de Software</li>
-      <li>Estatística Aplicada</li>
-      <li>Linguagem de Programação Orientada a Objetos
-        <ul>
-          <li>Java</li>
-        </ul>
-      </li>
-      <li>Redes de Computadores</li>
-    </ul>
-  </div>
-  
-  <div class="matemática" style="text-align: center;">
-    <h2>A Equação que me Define</h2>
-    <p>f(x) = 7x<sup>2</sup> + 2x + 13</p>
-  </div>
-  
-  <div class="titulos" style="text-align: center;">
-    <h3>Redes</h3>
-  </div>
-  
-  <div class="links" style="text-align: center;">
-    <a href="https://www.linkedin.com/in/victor-soares-vscds/">Linkedin</a>
-    <br><br> <a href="https://github.com/VictorSCDS">GitHub</a>
-  </div>
-  
-  <table border="5">
-   <thead  style="background-color: green; color: white;">
-    <tr>
-      <th>Projeto</th>
-      <th>Descrição</th>
-      <th>Linguagens utilizadas</th>
-      <th>Ano</th>
-    </tr>
-   </thead>
-   <tbody>
-    <tr>
-      <td>Pymonsters</td>
-      <td>Um jogo baseado em pokémon e outros rpgs antigos, totalmente feito em python, abandonado.</td>
-      <td>Python</td>
-      <td>2025</td>
-    </tr>
-    <tr>
-      <td>Monster Batle</td>
-      <td>Um jogo baseado no sistema de batalha de pokémon, feito em python e finalizado.</td>
-      <td>Python</td>
-      <td>2025</td>
-    </tr>
-    <tr>
-      <td>Churrasqueiro</td>
-      <td>Um sistema desktop para a frentede caixa de uma hamburgueria.</td>
-      <td>Java</td>
-      <td>2025</td>
-    </tr>
-   </tbody>
-  </table>
-  
-  <div class="formulario">
-    <form action="https://formsubmit.co/victor.user.scds@gmail.com" method="POST">
-      <fieldset>
-        <legend>Entre em contato</legend>
-        <label>Nome:</label><br>
-        <input type="text" name="nome" maxlength="50" required><br>
-        <label>E-mail:</label><br>
-        <input type="email" name="email" required><br>
-        <label>Senha:</label><br>
-        <input type="password" name="senha" minlength="8" maxlength="20" required><br>
-        <label>Telefone:</label><br>
-        <input type="tel" name="telefone"><br>
-        <label>Data de nascimento:</label><br>
-        <input type="date" name="data_nascimento" min="1920-01-01" max="2016-01-01"><br>
-        <label for="message">Descrição do projeto:</label><br>
-        <textarea id="message" name="message" rows="5" cols="30" maxlength="300" placeholder="Descreva o projeto que você deseja solicitar."></textarea><br>
-        <label>Selecione o tipo do projeto:</label><br>
-        <select name="tipo_projeto">
-          <option>
-            Web
-          </option>
-          <option>
-            Desktop
-          </option>
-          <option>
-            Mobile
-          </option>
-        </select>
-      </fieldset>
-      <input type="submit" value="Enviar" style="background-color: blue; color: white; border: none; padding: 8px 16px; cursor: pointer;">
-      <input type="reset" value="Limpar" style="background-color: red; color: white; border: none; padding: 8px 16px; cursor: pointer;">
-    </form>
-  </div>
+
+<body>
+    <header>
+        <h1>Portfólio</h1><br>
+        <hr>
+        <h2>Victor Soares Couto da silva</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="forms.html">Entrar em contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="imagens">
+            <img src="fotodeperfil.jpeg" alt="Foto de Perfil" width="150" height="150">
+        </div>
+
+        <h2>Projetos</h2>
+        <div class="allcards">
+
+            <div class="card">
+                <h3>Pymonsters</h3>
+                <p>Python</p>
+                <button class="botao" onclick="curtir(this)">Curtir</button>
+            </div>
+
+            <div class="card">
+                <h3>Monsters Battle</h3>
+                <p>Python</p>
+                <button class="botao" onclick="curtir(this)">Curtir</button>
+            </div>
+
+            <div class="card">
+                <h3>Churrasqueiro</h3>
+                <p>Java</p>
+                <button class="botao" onclick="curtir(this)">Curtir</button>
+            </div>
+
+        </div>
+
+        <p>Disciplinas Cursadas</p>
+            <div class="listas">
+                <ul type="square">
+                <li>Empreendedorismo em Négocios de Tic</li>
+                <li>Ética e Responsabilidade Socioambiental</li>
+                <li>Iniciação à Informática</li>
+                <li>Introdução à Programação
+                    <ul>
+                    <li>Python</li>
+                    </ul>
+                </li>
+                <li>Lingua Inglesa Aplicada</li>
+                <li>Matemática Aplicada</li>
+                <li>Arquitetura de Computadores</li>
+                <li>Banco de Dados I</li>
+                <li>Engenharia de Software</li>
+                <li>Estatística Aplicada</li>
+                <li>Linguagem de Programação Orientada a Objetos
+                    <ul>
+                    <li>Java</li>
+                    </ul>
+                </li>
+                <li>Redes de Computadores</li>
+                </ul>
+            </div>
+
+        <div class="tabprojetos">
+            <h2>Detalhamento dos Projetos</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nome do Projeto</th>
+                        <th>Tecnologias Utilizadas</th>
+                        <th>Descrição</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Pymonsters</strong></td>
+                        <td>Python, Pygame</td>
+                        <td>Jogo de aventura inspirado em Pokémon, desenvolvido com mecânicas gráficas em Python.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monsters Battle</strong></td>
+                        <td>Python, Pygame, CustomTkinter</td>
+                        <td>Simulador estratégico focado exclusivamente em batalhas, no estilo Pokémon Showdown.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Churrasqueiro</strong></td>
+                        <td>Java, Java Swing</td>
+                        <td>Interface gráfica para sistema de caixa e atendimento de uma hamburgueria.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+            
+        <div class="matematica" style="text-align: center;">
+            <h2>A Equação que me Define</h2>
+            <p>f(x) = 7x<sup>2</sup> + 2x + 13</p>
+        </div>
+
+        <h3>Redes</h3><br>
+        <div class="links">
+            <a href="https://www.linkedin.com/in/victor-soares-vscds/">
+                <img src="iconlinkedin.webp" alt="Logo linkedin" width="70" height="70"></a>
+            <a href="https://github.com/VictorSCDS">
+                <img src="icongithub.png" alt="Loogo github" width="70" height="70"></a>
+            <a href="https://www.instagram.com/victor.scds">
+                <img src="iconinstagram.png" alt="Logo instagram" width="70" height="70"></a>
+        </div>
+    </main>
+
+    <footer>
+        <p>A matemática demonstra a perfeição da vida! Acesso em: <span id="data"></span></p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
